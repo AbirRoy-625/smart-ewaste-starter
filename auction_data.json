@@ -1,0 +1,16 @@
+{
+    "DEEP": [
+        {
+            "name": "Lenovo LOQ",
+            "desc": "well condition",
+            "base_price": 5000,
+            "bids": [
+                {
+                    "company": "BOSCH",
+                    "amount": 10000
+                }
+            ]
+        }
+    ],
+    "kuheli": []
+}

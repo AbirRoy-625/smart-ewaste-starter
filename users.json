@@ -1,0 +1,30 @@
+{
+    "APPLE": {
+        "password": "8e3422bb8edabb3210ea20cf35369048323f47cac886d1f445d00edb891d902b",
+        "role": "seller"
+    },
+    "MICROSOFT": {
+        "password": "625700",
+        "role": "company"
+    },
+    "BOSCH": {
+        "password": "625700",
+        "role": "company"
+    },
+    "ABIR": {
+        "password": "625700",
+        "role": "company"
+    },
+    "DEEP": {
+        "password": "625700",
+        "role": "user"
+    },
+    "kuheli": {
+        "password": "625700",
+        "role": "user"
+    },
+    "HERITAGE": {
+        "password": "625700",
+        "role": "company"
+    }
+}
