@@ -26,5 +26,29 @@
     "HERITAGE": {
         "password": "625700",
         "role": "company"
+    },
+    "riju": {
+        "password": "625700",
+        "role": "user"
+    },
+    "DJ": {
+        "password": "625700",
+        "role": "company"
+    },
+    "ict": {
+        "password": "625700",
+        "role": "company"
+    },
+    "abirroy": {
+        "password": "625700",
+        "role": "user"
+    },
+    "aparna": {
+        "password": "625700",
+        "role": "user"
+    },
+    "roy industry": {
+        "password": "625700",
+        "role": "company"
     }
 }

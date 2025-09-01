@@ -1,0 +1,56 @@
+cat > .gitignore <<'EOF'
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.dylib
+*.dll
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Packaging / build
+pip-wheel-metadata/
+*.egg-info/
+.dist/
+build/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+*.env
+
+# Data & large assets
+data/
+datasets/
+models/
+checkpoints/
+*.h5
+*.tflite
+*.pb
+*.pt
+*.ckpt*
+*.pth
+*.zip
+*.tar.gz
+
+# Node
+node_modules/
+EOF

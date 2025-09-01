@@ -54,7 +54,7 @@ if img_file:
     save_path = Path("captures") / f"{pred_label}_{ts}.jpg"
     image.convert("RGB").save(save_path)
 
-    log_path = Path("captures") / "detections_log.csv"
+    log_path = Path("ewaste_data.csv")
     write_header = not log_path.exists()
     with open(log_path, "a", newline="") as f:
         w = csv.writer(f)
